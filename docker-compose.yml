@@ -1,7 +1,7 @@
 version: '3.8'
 services:
   polaris:
-    image: apache/polaris:latest
+    image: apache/polaris:1.1.0-incubating
     platform: linux/amd64
     ports:
       - "8181:8181"
@@ -24,7 +24,7 @@ services:
       retries: 5
 
   minio:
-    image: minio/minio:latest
+    image: minio/minio:RELEASE.2025-04-22T22-12-26Z
     environment:
       MINIO_ROOT_USER: admin
       MINIO_ROOT_PASSWORD: password
